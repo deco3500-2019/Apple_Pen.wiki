@@ -1,4 +1,5 @@
 References:
+
 [1] Wu, & Xie. (2018). Using time pressure and note-taking to prevent digital distraction behavior and enhance 
 online search performance: Perspectives from the load theory of attention and cognitive control. Computers in 
 Human Behavior, 88, 244–254. https://doi.org/10.1016/j.chb.2018.07.008
