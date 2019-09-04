@@ -16,6 +16,10 @@ The most interesting findings where:
 - Students that lack pedagogical technologies are creatively inferior than the ones who don't.
 - Effectiveness of used technology is greatly determined by willingness and engagement of the teacher as well as the implementation
 - Presenting course material in unique and/or dynamic ways engages the students
+### PG0114 - Digital Distraction in Higher Education
+Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, games, and the Internet. This tells us that there could be an opportunity for software on mobile platforms since the use of mobile computing in the classroom is both obiquitous and a widespread interest for.
+## Papers/existing solutions
+
 
 _______John__________
 # Design Opportunity / Concept
