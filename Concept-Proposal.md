@@ -19,10 +19,20 @@ The most interesting findings where:
 ### PG0114 - Digital Distraction in Higher Education
 Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, games, and the Internet. This tells us that there could be an opportunity for software on mobile platforms since the use of mobile computing in the classroom is both obiquitous and a widespread interest for.
 ## Papers/existing solutions
-
-
+### Twitter in the classroom[1]
+Elaborates the difficulties and importance of interactions in classroom in order to enhance engagement and ultimately academic performance. Also outlines some previous efforts on technological solutions to the domain, what worked and didn’t. These include:
+- The use of clickers to respond to questions in the lecture. Effectively engages students more than without, **but** there was no measurable learning improvement and there are equipment costs, in terms of both time and money, assosciated which makes deployment in large classrooms hard.
+- Using twitter as a platform for asking questions(the suggested solution from the paper). Effectively took advantage of the distributed presence of smartphones. Survey results showed that the scheme which consists of teacher presenting and students engaging/interacting with their phone screens effectively engages and improves student learning. The main issues identified were the assumption that everyone has a twitter account and that there are some people who are reluctant to making one.
 _______John__________
 # Design Opportunity / Concept
+## QuizRoom
+- Concept: Turn the lecture/classroom into a quiz session!
+The lecture will proceed as normal, but the teacher can surprise interrupt the class by prompting a question related to what has previously been said. The question can be posted verbally and/or on some platform. The students will trough some mobile device recieve a notification(vibration?) that lets them quickly access and answer the question. A score system will keep track of the students score during the lecture and a highscore will be maintained, introducing a game element to the concept and thereby a sense of achievement. Lecture continuous as normal after a certain time limit until a new question is prompted. Can be used to facilitate teachers need to track progress of the class, mark attendance, quiz performance, individually and as a class. Maybe players can (If they want) make profiles which are customizable, achieve prizes(customizables) and badges and achieve rankings based on their performance. The design of the concept will make good use of colors, animations and sound to better engage the participants
+###Key Aspects
+- The solution will preferably be light-weight in terms of setting up/preparing/executing questions and answers. This requirement is identified by looking at the existing solution "Kahoot.it" which relatively takes a lot of time to prepare (i.e before class starts). We would like to have something that could enable questions "on-the-go" if the teacher would suddenly feel the need for it. 
+### Users Audience
+The solution is aimed for high school and university lectures where paper [1] identified that in these large(r) types of classrooms effective interaction between students and lecturers is hard. More specifically in the types of lectures where course material is delivered as a presentation, i.e. the teacher talks and students usually just listens for the entire lecture. In this type of audience the use of mobile devices is also highly present, as mentioned earlier. 
+
 # Plan of Work
 _______Jenny ________
 <img width="693" alt="Screen Shot 2019-09-03 at 11 07 20" src="https://user-images.githubusercontent.com/54489989/64149387-2b9b5980-ce69-11e9-87bd-9952d8936b01.png">
