@@ -26,7 +26,7 @@ Elaborates the difficulties and importance of interactions in classroom in order
 _______John__________
 # Design Opportunity / Concept
 ## QuizRoom
-- Concept: Turn the lecture/classroom into a quiz session!
+### Concept: Turn the lecture/classroom into a quiz session!
 
 The lecture will proceed as normal, but the teacher can surprise interrupt the class by prompting a question related to what has previously been said. The question can be posted verbally and/or on some platform. The students will trough some mobile device recieve a notification(vibration?) that lets them quickly access and answer the question. A score system will keep track of the students score during the lecture and a highscore will be maintained, introducing a game element to the concept and thereby a sense of achievement. Lecture continuous as normal after a certain time limit until a new question is prompted. Can be used to facilitate teachers need to track progress of the class, mark attendance, quiz performance, individually and as a class. Maybe players can (If they want) make profiles which are customizable, achieve prizes(customizables) and badges and achieve rankings based on their performance. The design of the concept will make good use of colors, animations and sound to better engage the participants
 ### Key Aspects
