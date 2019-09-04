@@ -18,7 +18,8 @@ The most interesting findings where:
 - Presenting course material in unique and/or dynamic ways engages the students
 ### PG0114 - Digital Distraction in Higher Education
 Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, games, and the Internet. This tells us that there could be an opportunity for software on mobile platforms since the use of mobile computing in the classroom is both obiquitous and a widespread interest for.
-###Evaluation of computer tools for idea generation and team formation in project-based learning [2] 
+
+### Evaluation of computer tools for idea generation and team formation in project-based learning [2] 
 The article discusses the idea generation and team formation. It introduces two computer tools – Creativity Connector which is a social network tool to connects users who wish to participate in common project; Wikideas which helps to facilitate the generation of ideas in groups. To form creative teams, Creativity Connector makes use of the rating values assigned by each user to different ideas in Wikideas. With these values, the tool calculates the affinity between participants so that two participants who have similarly rated the same ideas will have a high affinity.
 Finding:
 A higher affinity of ability, ideas, and personality of team members can maximize the team cooperation efficiency and improve the affinity between team members. 
