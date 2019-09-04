@@ -42,8 +42,45 @@ The lecture will proceed as normal, but the teacher can surprise interrupt the c
 The solution is aimed for high school and university lectures where paper [1] identified that in these large(r) types of classrooms effective interaction between students and lecturers is hard. More specifically in the types of lectures where course material is delivered as a presentation, i.e. the teacher talks and students usually just listens for the entire lecture. In this type of audience the use of mobile devices is also highly present, as mentioned earlier. 
 
 # Plan of Work
-_______Jenny ________
+
 <img width="693" alt="Screen Shot 2019-09-03 at 11 07 20" src="https://user-images.githubusercontent.com/54489989/64149387-2b9b5980-ce69-11e9-87bd-9952d8936b01.png">
+
+### Research: 
+
+-	Based on the domain area, we will conduct more research on the existing solutions such as Kahoot, CSCW software or even Google document. It provides us the insights that what our concept is different from them and what we can modify or improve to better meet the requirements of our target audiences. 
+-	Several Qualitative/ quantitative research methods will be conducted aims to gather information from users. We will conduct methods such as interview, focus groups or observation based on our target audience and further investigate their experience in class. The problem area of the research process will be focused on the lecture content engagement for both students and the teaching staff. 
+
+### Analysis:
+
+-	Based in the data we collect from the research, we can analyze the establish requirements. We can use an affinity diagram which can group our large amount of data into themes and come out key insights. Also, we can conduct brainstorming methods such as SCAMPER/Five whys which can broaden our insights and find out more possibilities. After the analysis process, we will develop our initial design based on the insights and user requirements. 
+
+### Initial design: 
+
+-	Persona
+-	Storyboard
+-	Sitemap
+
+### Prototype:
+
+-	First iteration: 
+
+Design and build: 
+
+For the first prototype, we will develop a low-fidelity prototype or using existing software to testing one or part of main features. It will mainly focus on the user experience with the interaction instead of the UI design of our concept. 
+
+Testing: 
+
+For the first prototype testing, we will conduct basic testing method such as observation, notes taking, TAM and interview. We can gain feedback from the intuitive user expression/feedback. 
+-	Second iteration:
+
+Design and build: 
+
+Based on the evaluating outcome from the first prototype testing, we will develop a high-fidelity prototype based on the alternatives. It can be web-based which can fully simulate the execution and feedback to build an interaction process. 
+
+Testing: 
+
+The second prototype testing will test both UX and UI design. Methods such as Think aloud and Pluralistic walkthrough can be applied. 
+
 # Team
 # SCORE Analysis
 -------Anna-------
