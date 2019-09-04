@@ -129,7 +129,7 @@ I have media, advertisement and planning undergraduate background. I watched a l
 
 - Aspirations & Goals:
 
-
+This domain is my initial domain that I am interested in. I want to explore that how far we can go with this domain. Also, through this project, I hope that I can learn more programming skills and expand my mind by connecting with different thoughts and background culture. I want to practice my UX design skills and improve my communication ability.
 
    
 # SCORE Analysis
