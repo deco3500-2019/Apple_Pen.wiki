@@ -120,6 +120,17 @@ However, I am not good at coding especially JavaScript as it is important for we
 - Aspirations & Goals:
 
 Through the design iteration, I hope that I can practice and improve my UX design skills. From each design lifecycle, I hope that I can work with the team and develop high-quality alternatives based on the prototype testing and members' analysis process. 
+
+### Nian Liu
+
+- Strengths & Weaknesses:
+
+I have media, advertisement and planning undergraduate background. I watched a lot of creative advertisement cases in my undergraduate period. I had two and a half years of work experience about new media operation, game program planning, video editing, and mobile game promotion planning. My previous school tasks and jobs required me to think critically and creatively. I understand the importance of user-centered service. And I am good at editing pictures and videos by using Adobe Photoshop and Adobe Premiere. These skills may be useful for our further project. However, I lack programming skills. I only learned Python in the last semester. But I begin to have the basic understanding of the programming languages. I can have a good communication with our programmer.
+
+- Aspirations & Goals:
+
+
+
    
 # SCORE Analysis
 -------Anna-------
