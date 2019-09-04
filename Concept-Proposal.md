@@ -28,6 +28,11 @@ Therefore, only focus on one task at one time to make sure that students can onl
 
 
 ## Papers/existing solutions
+###Interactive polling with TurningPoint questions [2]
+Students can answer questions online in a real-time system. Therefore, instructors can supervise their answers, which brings some pressure to students. 
+###Making only lecture outlines available as digital notes [2]  
+Students can only see the outlines without the details, which give them a hint that they will miss the important information if they don’t pay attention to the class. 
+
 ### Twitter in the classroom[3]
 Elaborates the difficulties and importance of interactions in the classroom in order to enhance engagement and ultimately academic performance. Also outlines some previous efforts on technological solutions to the domain, what worked and what didn’t. These include:
 - The use of clickers to respond to questions in the lecture. Effectively engages students more than without, **but** there was no measurable learning improvement and there are equipment costs, in terms of both time and money, associated which makes deployment in large classrooms hard.
