@@ -96,5 +96,17 @@ In general, I have relatively strong capacities in design. Because I have a back
 - Aspirations & Goals:
 
 Through this project, I hope I can deeply understand the meaning of social and mobile. And gain more experiences of programming. I hope this project can inspire me thinking and solving problems from different point of view. Most important thing is have a good friendship between our team numbers.  
+
+### Jenny Li
+
+- Strengths & Weaknesses:
+
+I am good at design and UX testing. Based on the skills learned from previous courses, I have solid skills with the research method and prototype testing method. 
+However, I am not good at coding especially JavaScript as it is important for web development. 
+
+- Aspirations & Goals:
+
+Through the design iteration, I hope that I can practice and improve my UX design skills. From each design lifecycle, I hope that I can work with the team and develop high-quality alternatives based on the prototype testing and members' analysis process. 
+   
 # SCORE Analysis
 -------Anna-------
