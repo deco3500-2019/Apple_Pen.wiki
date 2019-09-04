@@ -85,5 +85,15 @@ Testing:
 The second prototype testing will test both UX and UI design. Methods such as Think aloud and Pluralistic walkthrough can be applied. 
 
 # Team
+
+### Jun Jiang
+
+- Strengths & Weaknesses:
+
+In general, I have relatively strong capacities in design. Because I have a background in film production.(I have been studying film production for four years.) So I think I am good at pictures, videos, and audio. These may be helpful for this project. However, my ability to programming is relatively lacking, but not that weakness. It is not very hard for me to help the programmer in our team to build this project.
+
+- Aspirations & Goals:
+
+Through this project, I hope I can deeply understand the meaning of social and mobile. And gain more experiences of programming. I hope this project can inspire me thinking and solving problems from different point of view. Most important thing is have a good friendship between our team numbers.  
 # SCORE Analysis
 -------Anna-------
