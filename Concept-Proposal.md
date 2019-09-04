@@ -21,7 +21,9 @@ Highlights that digital devices are extremely prominent students daily lives, bu
 
 ### Evaluation of computer tools for idea generation and team formation in project-based learning [2] 
 The article discusses the idea generation and team formation. It introduces two computer tools – Creativity Connector which is a social network tool to connects users who wish to participate in common project; Wikideas which helps to facilitate the generation of ideas in groups. To form creative teams, Creativity Connector makes use of the rating values assigned by each user to different ideas in Wikideas. With these values, the tool calculates the affinity between participants so that two participants who have similarly rated the same ideas will have a high affinity.
+
 Finding:
+
 A higher affinity of ability, ideas, and personality of team members can maximize the team cooperation efficiency and improve the affinity between team members. 
 ## Papers/existing solutions
 ### Twitter in the classroom[1]
