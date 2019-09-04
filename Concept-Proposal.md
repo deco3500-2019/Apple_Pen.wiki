@@ -18,26 +18,27 @@ The most interesting findings where:
 - Presenting course material in unique and/or dynamic ways engages the students
 ### PG0114 - Digital Distraction in Higher Education
 Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, games, and the Internet. This tells us that there could be an opportunity for software on mobile platforms since the use of mobile computing in the classroom is both obiquitous and a widespread interest for.
-- The external and open Internet may be harmful to students’ attention. Because redundant and irrelevant task information from Internet can be a crucial and major distractor for students.
-Therefore, only focus on one task at one time to make sure that students can only get one environmental stimulus, especially information stimulus, is significant for helping students concentrate on their primary tasks. 
-- People are impacted by their social community. Students are worried about to miss some important information from their social connection. They are not only distracted by their own but also distracted by other students’ behaviors.
-- Students need some constraints and pressure to help them concentrate on their primary tasks. Note-taking is a good way to help students focus on their class. Time pressure also can be a useful solution to regularize students’ behaviors.
-- Students will be attracted by creative teaching content and forms.
+- The external and open Internet may be harmful to students’ attention. Because redundant and irrelevant task information from Internet can be a crucial and major distractor for students. [1]
+Therefore, only focus on one task at one time to make sure that students can only get one environmental stimulus, especially information stimulus, is significant for helping students concentrate on their primary tasks. [1]
+- People are impacted by their social community. Students are worried about to miss some important information from their social connection. They are not only distracted by their own but also distracted by other students’ behaviors.[2]
+- Students need some constraints and pressure to help them concentrate on their primary tasks. Note-taking is a good way to help students focus on their class. Time pressure also can be a useful solution to regularize students’ behaviors.[1][2]
+- Fresh things can catch students’ eyes. Students will be attracted by creative teaching content and forms. [2]
+
 
 
 ## Papers/existing solutions
-### Twitter in the classroom[1]
+### Twitter in the classroom[3]
 Elaborates the difficulties and importance of interactions in the classroom in order to enhance engagement and ultimately academic performance. Also outlines some previous efforts on technological solutions to the domain, what worked and what didn’t. These include:
 - The use of clickers to respond to questions in the lecture. Effectively engages students more than without, **but** there was no measurable learning improvement and there are equipment costs, in terms of both time and money, associated which makes deployment in large classrooms hard.
 - Using twitter as a platform for asking questions(the suggested solution from the paper). Effectively took advantage of the distributed presence of smartphones. Survey results showed that the scheme which consists of teacher presenting and students engaging/interacting with their phone screens effectively engages and improves student learning. The main issues identified were the assumption that everyone has a twitter account and that there are some people who are reluctant to make one.
 
-### Evaluation of computer tools for idea generation and team formation in project-based learning [2] 
+### Evaluation of computer tools for idea generation and team formation in project-based learning [4] 
 The article discusses the idea generation and team formation. It introduces two computer tools – Creativity Connector which is a social network tool to connects users who wish to participate in common project; Wikideas which helps to facilitate the generation of ideas in groups. To form creative teams, Creativity Connector makes use of the rating values assigned by each user to different ideas in Wikideas. With these values, the tool calculates the affinity between participants so that two participants who have similarly rated the same ideas will have a high affinity.
 
 Finding:
 
 A higher affinity of ability, ideas, and personality of team members can maximize the team cooperation efficiency and improve the affinity between team members. 
-### Five Ways Teachers Can Use—and Create—Augmented Reality Experiences[3]
+### Five Ways Teachers Can Use—and Create—Augmented Reality Experiences[5]
 Educators are constantly challenged to find ways to keep students’ attention in class when, outside of school, their world is full of all kinds of highly compelling and visually stimulating media. Many educators find that gamifying learning keeps students engaged.
 
 For example,  BreakoutEDU is an educational game platform that includes a curated set of physical materials—think padlocks, boxes and invisible ink—and activities across a wide range of subjects and grade levels. Students might sort images annotated with letters by the state of matter (solid, liquid, or gas), for instance, revealing a secret code word that gets them one step closer to the goal. BreakoutEDU is a physical game platform, requiring a significant amount of planning and manual configuration—setting combinations locks, writing clues on hint cards, hiding clues around the classroom—and then supervising the activity as the teams go about their gameplay.
