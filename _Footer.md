@@ -1,0 +1,2 @@
+References:
+[1]Y. Kim, S. Jeong, Y. Ji, S. Lee, K. H. Kwon, and J. W. Jeon, “Smartphone Response System Using Twitter to Enable Effective Interaction and Improve Engagement in Large Classrooms,” IEEE Transactions on Education, vol. 58, no. 2, pp. 98–103, May 2015.
