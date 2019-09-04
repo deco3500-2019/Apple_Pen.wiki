@@ -23,6 +23,7 @@ Therefore, only focus on one task at one time to make sure that students can onl
 - People are impacted by their social community. Students are worried about to miss some important information from their social connection. They are not only distracted by their own but also distracted by other students’ behaviors.[2]
 - Students need some constraints and pressure to help them concentrate on their primary tasks. Note-taking is a good way to help students focus on their class. Time pressure also can be a useful solution to regularize students’ behaviors.[1][2]
 - Fresh things can catch students’ eyes. Students will be attracted by creative teaching content and forms. [2]
+- Network limitation is another crucial way for helping students avoid being distracted. Block applications or set gateway on students’ digital technologies while having classes can help them reduce exposure to redundant information. [2]
 
 
 
