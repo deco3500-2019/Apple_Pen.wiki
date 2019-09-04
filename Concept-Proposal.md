@@ -28,9 +28,9 @@ Therefore, only focus on one task at one time to make sure that students can onl
 
 
 ## Papers/existing solutions
-###Interactive polling with TurningPoint questions [2]
+### Interactive polling with TurningPoint questions [2]
 Students can answer questions online in a real-time system. Therefore, instructors can supervise their answers, which brings some pressure to students. 
-###Making only lecture outlines available as digital notes [2]  
+### Making only lecture outlines available as digital notes [2]  
 Students can only see the outlines without the details, which give them a hint that they will miss the important information if they don’t pay attention to the class. 
 
 ### Twitter in the classroom[3]
