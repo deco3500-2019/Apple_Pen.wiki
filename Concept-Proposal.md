@@ -139,7 +139,17 @@ I have a Business Administration undergraduate learning background which can let
 
 - Aspirations & Goals:
 
-I hope I can have a good experience of building a entire project. Also, I hope I that the previous experience of theory such as testing methods or prototype development skills can be practiced and help to contributes to the team projects.  
+I hope I can have a good experience of building a entire project. Also, I hope I that the previous experience of theory such as testing methods or prototype development skills can be practiced and help to contributes to the team projects.
+
+### Scott Hagen Gullaksen
+
+ - Strengths & Weaknesses:
+
+I'm in my fourth year in an integrated masters degree in computer science which naturally has made me confident in programming and a range of technologies for software development. Due to the broadness of my degree I have also taken courses like HCI which have given me basic skills within design theory. I've worked a lot in teams on various projects, so I'm used to collaborating with other people and using collaboration regimes such as lean/agile/iterative processes. I use git on a daily to weekly basis.
+My main weakness would be that I don't have an equally strong academic background as my team members, both generally and in design. I'm also not at all familiar with prototype software.
+
+- Aspirations & Goals:
+I hope to become better at fast prototyping so I can gain insights about users that is actually helpful. I want to be able to perform good interviews yielding exclusive data that is really valuable. Building technology probes would also be very interesting to learn to do. By the end of the semester I hope to have fully understood my users needs so I have a clear Idea on how to proceed in the domain.  
    
 # SCORE Analysis
 ## Strengths
