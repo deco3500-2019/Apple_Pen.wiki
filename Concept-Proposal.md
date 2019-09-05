@@ -131,6 +131,15 @@ I have media, advertisement and planning undergraduate background. I watched a l
 
 This domain is my initial domain that I am interested in. I want to explore that how far we can go with this domain. Also, through this project, I hope that I can learn more programming skills and expand my mind by connecting with different thoughts and background culture. I want to practice my UX design skills and improve my communication ability.
 
+### Annan Yuan
+
+- Strengths & Weaknesses:
+
+I have a Business Administration undergraduate learning background which can let me think more rationally. As an Interaction Design student, I am good at design thinking, brainstorming and prototype building. I am also good at using design softwares like Adobe Illustrator and Adobe Indesign but I have a lack skill of coding. 
+
+- Aspirations & Goals:
+
+I hope I can have a good experience of building a entire project. Also, I hope I that the previous experience of theory such as testing methods or prototype development skills can be practiced and help to contributes to the team projects.  
    
 # SCORE Analysis
 ## Strengths
