@@ -149,6 +149,7 @@ I'm in my fourth year in an integrated masters degree in computer science which 
 My main weakness would be that I don't have an equally strong academic background as my team members, both generally and in design. I'm also not at all familiar with prototype software.
 
 - Aspirations & Goals:
+
 I hope to become better at fast prototyping so I can gain insights about users that is actually helpful. I want to be able to perform good interviews yielding exclusive data that is really valuable. Building technology probes would also be very interesting to learn to do. By the end of the semester I hope to have fully understood my users needs so I have a clear Idea on how to proceed in the domain.  
    
 # SCORE Analysis
