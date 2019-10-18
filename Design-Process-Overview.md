@@ -77,3 +77,5 @@ There is the link of our final prototype (https://www.figma.com/proto/jniZkKkOKA
 Raw data we received from testing session (https://github.com/deco3500-2019/Apple_Pen/issues/18)
 
 In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
+
+Based on some small changed on the final prototype, our application will make the same change as well . 
