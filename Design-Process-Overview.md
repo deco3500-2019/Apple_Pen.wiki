@@ -47,4 +47,4 @@ As we already found some solutions to achieve the main features of our applicati
 
 Before the testing process, we all compete our own work.
 Including:
-1. Host Page -- 
+1. Teacher Page(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/11
