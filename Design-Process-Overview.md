@@ -35,6 +35,6 @@ https://github.com/deco3500-2019/Apple_Pen/issues/6
 
 Another feature of our application is allow host post a question with answers and client will receive the question and answer it . The system will check client's choice and sent the results back to the host . In order to achieve this functionality, the question and answers should be stored on the server database . Here is the solution.
 https://github.com/deco3500-2019/Apple_Pen/issues/7
-As the project goes on, this solution may not a good idea when many users are accessing and overwriting to the same file . So that, we rewrite persistent data structure to cater for this situation . (
+As the project goes on, this solution may not a good idea when many users are accessing and overwriting to the same file . So that, we rewrite persistent data structure to cater for this situation . (https://github.com/deco3500-2019/Apple_Pen/issues/14)
 
 
