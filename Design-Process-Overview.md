@@ -38,7 +38,7 @@ https://github.com/deco3500-2019/Apple_Pen/issues/7
 
 As the project goes on, this solution may not a good idea when many users are accessing and overwriting to the same file . So that, we rewrite persistent data structure to cater for this situation. (https://github.com/deco3500-2019/Apple_Pen/issues/14)
 
-We also need a method to maintaining json file for each new user entering the application .
-( 
+We also need a method to maintaining json file for each new user entering the application.
+(https://github.com/deco3500-2019/Apple_Pen/issues/9)
 
 
