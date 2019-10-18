@@ -41,4 +41,7 @@ As the project goes on, this solution may not a good idea when many users are ac
 We also need a method to maintaining json file for each new user entering the application.
 (https://github.com/deco3500-2019/Apple_Pen/issues/9)
 
+As we already found some solutions to achieve the main features of our application, it is time to focus on the interfaces of the application. At the beginning of this process, we suffer some obstacles because some of our team numbers are not good at react. So that, we find an online tutorial for them (https://reactjs.org/);(https://material-ui.com/getting-started/usage/), they spend some time to learn it. After learning how to use react to build a webpage. Everyone design and develop at least one page of the application . In the developing process, we also have some environment issues . The solution of this problem is find a online sandbox to develop the webpage. (https://codesandbox.io/dashboard)
 
+Before the testing process, we all compete our own work.
+  
