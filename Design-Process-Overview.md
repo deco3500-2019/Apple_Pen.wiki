@@ -71,3 +71,9 @@ The original one is too complicated to use.
 Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity. 
 
 There is the link of our final prototype (https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down)
+
+# Evaluation 
+
+Raw data we received from testing session (https://github.com/deco3500-2019/Apple_Pen/issues/18)
+
+In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
