@@ -13,3 +13,8 @@ We give a pitch on the workshop in week 6. You can see more details on the slide
 Since we already have the concept of our application, in this step we start generating specific ideas for our application we want to test . Including ideas on the technologies we want to use, user interfaces, potential interaction flows and key functions that our application might have . 
 We generate a map draw on workshop in week 7, that is help us to identify the core requirements of our application . 
 For more details, please see https://github.com/deco3500-2019/Apple_Pen/issues/4
+
+# Interview & Card Sorting
+
+Based on the core requirements of our application from last step, we want to have some feedback from our target audiences-- student & teacher. So that, we decided to do some interviews . We write some potential questions and each of our team numbers must do at least one interview with the questions we wrote before . For more details of the process of the interview, please see  
+Next, with the feedbacks from the interview, we do a card sorting on workshop, in order to find some insights of our application . 
