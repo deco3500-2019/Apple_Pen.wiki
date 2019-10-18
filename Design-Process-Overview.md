@@ -1,6 +1,6 @@
 # Set Up Design Concept
 
-Based on the domain we choose and individual research we did, we set up ur design concept--Quiz Room . 
+Based on the domain we choose and individual research we did (https://github.com/deco3500-2019/Apple_Pen/issues/2), we set up ur design concept--Quiz Room . 
 We give a pitch on the workshop in week 6. You can see more details on the slides below we demonstrated on workshop . 
 ![Imgur](https://i.imgur.com/fpKwFgy.png)
 ![Imgur](https://i.imgur.com/bMsUW8M.png)
