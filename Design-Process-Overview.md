@@ -48,7 +48,12 @@ As we already found some solutions to achieve the main features of our applicati
 Before the testing process, we all compete our own work.
 Including:
 1. Teacher Screen(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/11
-2. Teacher screen-Result & Chart(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/16
+2. Teacher Screen-Result & Chart(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/16
 3. Student Screen-Loin Page & Ranking Page(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/19
-4. Student screen-Quiz Interaction(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/13
+4. Student Screen-Quiz Interaction(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/13
+
+Then we add functionalities into pages with methods I already mentioned at the start of this part . Basically, just create a link between teacher screen and student screen . For more details, please see links below.
+1. Teachers Screen(Backend Functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/15
+2. Student Screen(Backend functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/12
+
  
