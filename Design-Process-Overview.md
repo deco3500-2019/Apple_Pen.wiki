@@ -22,3 +22,8 @@ https://github.com/deco3500-2019/Apple_Pen/issues/1
 
 Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
 https://github.com/deco3500-2019/Apple_Pen/issues/3
+
+# Prototype
+
+As the results of card sorting, we confirmed what our application would be . Including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
+
