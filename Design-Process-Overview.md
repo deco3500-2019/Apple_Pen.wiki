@@ -30,3 +30,4 @@ https://github.com/deco3500-2019/Apple_Pen/issues/8
 
 # Start Work On Application 
 
+The key feature of our application is communicate between between teacher and student . That means we need to create a link between teacher's application and student's application . In order to solve this problem, we create a routes for both host and client . That is how to do it . 
