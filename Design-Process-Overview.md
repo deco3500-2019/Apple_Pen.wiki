@@ -67,5 +67,7 @@ According to the testing plan, we decided to create a brand new prototype for te
 The original one is too complicated to use.
 4. Our final concept is more like an applet. It is short and sweet.
 5. We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
+
 Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity. 
+
 There is the link of our final prototype (https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down)
