@@ -12,4 +12,4 @@ We give a pitch on the workshop in week 6. You can see more details on the slide
 
 Since we already have the concept of our application, in this step we start generating specific ideas for our application we want to test . Including ideas on the technologies we want to use, user interfaces, potential interaction flows and key functions that our application might have . 
 We generate a map draw on workshop in week 7, that is help us to identify the core requirements of our application . 
-For more details, please see 
+For more details, please see https://github.com/deco3500-2019/Apple_Pen/issues/4
