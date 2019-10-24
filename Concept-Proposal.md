@@ -181,7 +181,7 @@ Besides that, we also found some existing solutions for our domain. There are so
 In summary, based on these previous survey and research, we decided to create a concept called Quiz Room for our problem space. We are going to combine these useful factors above to enhance the interaction experience and the engagement degree among students and teachers in the classroom. We create this concept for higher education students which also will help ourselves to find out a better way to learn in the college.
 
 
-References:
+## References
 
 [1] Wu, & Xie. (2018). Using time pressure and note-taking to prevent digital distraction behavior and enhance 
 online search performance: Perspectives from the load theory of attention and cognitive control. Computers in 
