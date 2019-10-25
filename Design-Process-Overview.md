@@ -1,3 +1,7 @@
+how did you tackle this problem? Use images and extended captions to
+explain the design process and how your ideas evolved. Mention any limitations and
+relevant theory.
+
 # Set Up Design Concept
 
 Based on the domain we choose and individual research we did (https://github.com/deco3500-2019/Apple_Pen/issues/2), we set up our design concept--Quiz Room . 
