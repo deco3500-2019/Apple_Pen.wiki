@@ -4,7 +4,17 @@ relevant theory.
 
 # Set Up Design Concept
 
-Based on the domain we choose and individual research we did (https://github.com/deco3500-2019/Apple_Pen/issues/2), we set up our design concept--Quiz Room . 
+Based on the domain we choose and individual research we did, we set up our design concept--Quiz Room . Teachers will post quizzes on the web-based terminal of the Quiz Room. The students will receive and answer the quiz through their mobile devices. A scoring system will keep tracking of the student’s scores during the lecture and calculate the top three majors’ scores and show on the scoreboard. Lecture continuous as normal after a specific time limit until a new question is prompted. It can be used to facilitate teachers’ need a to track the progress of the class, mark attendance, quiz performance, individually and as a class. 
+
+# Literature Review
+
+Through literature review(https://github.com/deco3500-2019/Apple_Pen/issues/2), we found following factors that effect active participation in large class. 
+1. Even though PowerPoint are not the most revolutionising in terms of technology —- When done right, the addition of colours, pictures and sound makes it a productive pedological approach. 
+2. People remember about 75% of what they see, hear and do simultaneously —- full engagement is key. 
+3. Student that lack pedagogical technologies are creatively inferior that the ones who do not. 
+4. Effectiveness of used technology is greatly determined bu willingness and engagement of the teacher as well as the implementation. 
+5. Presenting course material in unique and dynamic ways engages the students. 
+6. Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, game, and the internet. 
 
 # Interview & Card Sorting
 
