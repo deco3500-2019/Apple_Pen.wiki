@@ -16,10 +16,19 @@ Through literature review(https://github.com/deco3500-2019/Apple_Pen/issues/2), 
 5. Presenting course material in unique and dynamic ways engages the students. 
 6. Highlights that digital devices are extremely prominent students daily lives, but this in turn has also provided new opportunities for students to be distracted in the classroom by social media, game, and the internet. 
 
+And also, there are existing solutions which included in literature that can potentially solve this problem.
+1. Interactive polling with TurningPoint questions.
+2. Making only lecture outlines available as digital notes. 
+3. Twitter in the classroom. 
+4. Evaluation of computer tools for idea generation and team formation in project-based learning. 
+5. BreakoutEDU is an educational gam platform which is full fo all kinds of highly compelling and visually simulating media. 
+
 # Interview & Card Sorting
 
-Based on the core requirements of our application from last step, we want to have some feedback from our target audiences-- student & teacher. So that, we decided to do some interviews . We write some potential questions and each of our team numbers must do at least one interview with the questions we wrote before . For more details of the process of the interview, please see 
+We conducted interview which aims to investigate the real feedback and advice from our target user group. We write some potential questions and each of our team numbers must do at least one interview with the questions we wrote before . For more details of the process of the interview, please see 
 https://github.com/deco3500-2019/Apple_Pen/issues/1
+
+In the process of interview, we found that it is a common phenomenon for college students to not participate pr inactive participate into the lecture because of theorical work is much more that practical work which further lead to interest losing and distraction. Also we asked about the opinion and feedback on existing in-class technology such as Kahoot. These feedback can help us to absorb the advantages and avoid the disadvantages on our design. 
 
 Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
 https://github.com/deco3500-2019/Apple_Pen/issues/3
