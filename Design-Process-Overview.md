@@ -40,6 +40,16 @@ We generate a map draw on workshop in week 7, that is help us to identify the co
 For more details, please see  
 https://github.com/deco3500-2019/Apple_Pen/issues/4
 
+In this process, essential components have been found, including:
+1. Communication between lecture’s and student’s device. 
+2. Lecturer must be easily ask question through interface.
+3. Student must be able to easily answer the questions.
+4. Lecturer should be able to easily collect the answer in an informative way. 
+5. Students must be able to answer on their phones.
+6. Students must be notified when the questions are asked. 
+7. Students should also be able to see their progress or results. 
+
+
 # Prototype
 
 Then we confirmed what our application would be . Including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
