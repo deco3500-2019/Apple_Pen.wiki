@@ -4,6 +4,8 @@ Link to the prototype, and instructions for how to deploy and use it, including 
 - Tested for laptop and android
 - Picture of different screens
 
-# Installation
+
+# Installation
+
 
 # How to use it
