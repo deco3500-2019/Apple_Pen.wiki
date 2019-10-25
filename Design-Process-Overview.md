@@ -50,10 +50,40 @@ In this process, essential components have been found, including:
 7. Students should also be able to see their progress or results. 
 
 
-# Prototype
+# Develop Prototype
 
-Then we confirmed what our application would be . Including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
+After we confirmed what our application would be, including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
 https://github.com/deco3500-2019/Apple_Pen/issues/8
+
+# Testing Session 
+
+Before the testing session, we set up our testing plan, including the purpose, timetable and method . You can see more details here (https://github.com/deco3500-2019/Apple_Pen/issues/10)
+
+According to the testing plan, we decided to create a brand new prototype for testing . The reason why we do not use our initial prototype are:
+1. The main purpose of our concept is to let users use our website simply.
+2. The way of interaction should be real-time and concise.
+3. Students can know their results for the questions immediately. They should answer the questions step by step.
+The original one is too complicated to use.
+4. Our final concept is more like an applet. It is short and sweet.
+5. We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
+
+Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity. 
+
+There is the link of our final prototype (https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down)
+
+What feedback we want to get from users?
+-we want to test about the operation flow and functionality of the website, and get the feedback about the UI design, website structure and user experience. 
+
+What is the aim for the testing?
+-by conducting the testing, we aim to test the usability of the technique of the website by observe the interaction between the use and the interface. We also aim to build a bridge between the use and developer, the user and the app in the first stage, which encourage the communication and comeuppance more creative ideas. 
+
+# Evaluation 
+
+Raw data we received from testing session (https://github.com/deco3500-2019/Apple_Pen/issues/18)
+
+In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. The reason why we do this change is most of participants felt confused about the text. It causes the misunderstanding that it is the system delay. Also, user advised that they want to have access to personal score too. Based on the feedback, we adjust our interface. For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
+
+Based on some small changed on the final prototype, our application will make the same change as well . 
 
 # Start Work On Application 
 
