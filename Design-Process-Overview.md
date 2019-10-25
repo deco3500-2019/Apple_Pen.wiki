@@ -112,3 +112,8 @@ Including:
 Then we add functionalities into pages with methods I already mentioned at the start of this part . Basically, just create a link between teacher screen and student screen . For more details, please see links below.
 1. Teachers Screen(Backend Functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/15
 2. Student Screen(Backend functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/12
+
+# Final Demonstration
+
+In week 13, we test our final prototype on workshop, which is very successful. 
+Here is the link of final prototype: 
