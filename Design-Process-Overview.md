@@ -113,4 +113,5 @@ Then we add functionalities into pages with methods I already mentioned at the s
 # Final Demonstration
 
 In week 13, we test our final prototype on workshop, which is very successful. 
+
 Here is the link of final prototype: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
