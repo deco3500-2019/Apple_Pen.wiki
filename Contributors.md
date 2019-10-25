@@ -16,3 +16,10 @@
 4. Prototype user testing 
 5. Prototype testing evaluation
 6. Conference poster
+
+### Jun Jiang
+
+1. User research & Evaluation 
+2. Ideation & Design Solution 
+3. Design Process Overview 
+4. Teachers page frontend 
