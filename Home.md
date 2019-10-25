@@ -8,3 +8,4 @@ Based on our own previous experiences we generally agreed that for the most part
 During the whole process, the solution we offer is an application called “Quiz Room”. Basically, this application consists of client part & host part. Teacher can edit and send questions through the host part, and then student will receive the questions and can answer it through the client part. The feedback will return to the host part and when the session closed by teacher, the student will receive their finally result.
 
 For more details of our application: 
+https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
