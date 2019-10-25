@@ -13,3 +13,5 @@ The prototype was developed mainly for androids and laptop, so the UI might diff
 ## The teachers Interface
 Is accessible through "localhost:4000/host". The resulting screen should be this:
 <img width="1209" alt="Skjermbilde 2019-10-25 kl  11 02 25" src="https://user-images.githubusercontent.com/25436721/67535981-580c7d00-f718-11e9-8d3a-e04f186a22fb.png">
+
+Opening this window effectively starts a new quiz session. Students are now able to join the session. When students join, the participants counter starts incrementing. If you close the tab, it stops the session and students are shown the results of the quiz session. After a refresh they will see that they have been logged out.
