@@ -23,3 +23,4 @@
 2. Ideation & Design Solution 
 3. Design Process Overview 
 4. Teachers Page Frontend(https://github.com/deco3500-2019/Apple_Pen/issues/11) 
+5. Project Summary(https://github.com/deco3500-2019/Apple_Pen/wiki)
