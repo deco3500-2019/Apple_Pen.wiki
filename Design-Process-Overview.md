@@ -1,6 +1,3 @@
-how did you tackle this problem? Use images and extended captions to
-explain the design process and how your ideas evolved. Mention any limitations and
-relevant theory.
 
 # Set Up Design Concept
 
@@ -116,4 +113,4 @@ Then we add functionalities into pages with methods I already mentioned at the s
 # Final Demonstration
 
 In week 13, we test our final prototype on workshop, which is very successful. 
-Here is the link of final prototype: 
+Here is the link of final prototype: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
