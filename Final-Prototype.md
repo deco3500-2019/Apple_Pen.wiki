@@ -12,3 +12,4 @@ The prototype was developed mainly for androids and laptop, so the UI might diff
 # How to use it
 ## The teachers Interface
 Is accessible through "localhost:4000/host". The resulting screen should be this:
+<img width="1209" alt="Skjermbilde 2019-10-25 kl  11 02 25" src="https://user-images.githubusercontent.com/25436721/67535981-580c7d00-f718-11e9-8d3a-e04f186a22fb.png">
