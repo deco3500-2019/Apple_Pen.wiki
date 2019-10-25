@@ -5,12 +5,14 @@ relevant theory.
 # Set Up Design Concept
 
 Based on the domain we choose and individual research we did (https://github.com/deco3500-2019/Apple_Pen/issues/2), we set up our design concept--Quiz Room . 
-We give a pitch on the workshop in week 6. You can see more details on the slides below.
-![Imgur](https://i.imgur.com/fpKwFgy.png)
-![Imgur](https://i.imgur.com/bMsUW8M.png)
-![Imgur](https://i.imgur.com/7CQrtbB.png)
-![Imgur](https://i.imgur.com/7EfOIVz.png)
-![Imgur](https://i.imgur.com/BS8RHc1.png)
+
+# Interview & Card Sorting
+
+Based on the core requirements of our application from last step, we want to have some feedback from our target audiences-- student & teacher. So that, we decided to do some interviews . We write some potential questions and each of our team numbers must do at least one interview with the questions we wrote before . For more details of the process of the interview, please see 
+https://github.com/deco3500-2019/Apple_Pen/issues/1
+
+Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
+https://github.com/deco3500-2019/Apple_Pen/issues/3
 
 # Generate Ideas & Establish Requirements
 
