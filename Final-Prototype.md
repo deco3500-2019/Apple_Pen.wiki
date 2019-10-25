@@ -10,3 +10,5 @@ The prototype was developed mainly for androids and laptop, so the UI might diff
 5. The server should now be running on your local machine and serving content through your local IP address (localhost in your browser window.) on port 4000. I.e. type "localhost:4000" in your browser to see if it shows you the login page. You can access the login page on your phone by typing "192.168.1.8:4000" in your phones browser.
 
 # How to use it
+## The teachers Interface
+Is accessible through "localhost:4000/host". The resulting screen should be this:
