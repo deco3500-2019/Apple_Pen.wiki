@@ -31,7 +31,7 @@ If you try to login before the teacher has started the session, it will not resp
 ![Screenshot_20191025-113529_Chrome](https://user-images.githubusercontent.com/25436721/67536738-f5b57b80-f71b-11e9-884a-5b00a76574bc.jpg)
 This is the Idle page, and is where the application listens for new questions. The screen encourages students to pay attention to class since there are currently no questions to be answered.
 
- When the teachers posts a new question. They are greeted with this screen:
+Using the teachers UI to create a new question where I ask about the students colour preference, they are greeted with this screen:
 ![Screenshot_20191025-113624_Chrome](https://user-images.githubusercontent.com/25436721/67536739-f64e1200-f71b-11e9-8880-f24e5633597b.jpg)
 
 You can choose an answer by tapping one of the boxes:
