@@ -187,12 +187,15 @@ By conducting the testing, we aim to test the usability of the technique of the 
 
 ### Methods
 * Observation
+
 We observe the testing process and write down the observation notes , including the efficiency of user completed the task, the fluency of user navigates the app, the emotion of user during the process, etc.
 
 * TAM
+
 After users complete three tasks, we asked the users to complete a TAM. It is used to get the feedback from user about the functionality, practicality and effectivity. Through the TAM, it helps us to view the feedback more efficiently and synthetically.
 
 * Benchmark
+
 One person from our group who is familiar with the prototype will be the expert. The user will need to complete one round of puzzle game and find the description about the corresponding location.
 
 Following data will be recorded:
