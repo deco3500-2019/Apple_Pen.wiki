@@ -16,6 +16,14 @@ link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 ## Prototype Links
 
 1. InVision Prototype: https://github.com/deco3500-2019/Apple_Pen/issues/8
+
+We decided do not testing the prototype in Week 11 . Because:
+*The main purpose of our concept is to let users use our website simply.
+*The way of interaction should be real-time and concise.
+*Students can know their results for the questions immediately. They should answer the questions step by step. The original one is too complicated to use.
+*Our final concept is more like an applet. It is short and sweet.
+*We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
+
 2. Figma prototype used for the user testing in Week 11: https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down
 3. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
  
