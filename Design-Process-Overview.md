@@ -173,10 +173,26 @@ Link: https://github.com/deco3500-2019/Apple_Pen/issues/8
 
 ### Figma Prototype 
 
+After group discussion, we built a prototype in students' version by using Figma. In this version, the graphic design is more simple and clearer and consistent with the final product we expect to build. The quiz interaction in students' screen has the abilities below:
+* Waiting for questions released by teacher;
+* Checking questions;
+* Selecting answer;
+* Time limitation notification;
+* Receiving feedback of the answers.
 
+#### Problems & Solutions
+Problems in bar chart of the ranking page.
 
-After we confirmed what our application would be, including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
-https://github.com/deco3500-2019/Apple_Pen/issues/8
+Solutions:
+Sent an email to Mr. Seb Zuloag for help.
+
+This is the feedback from Mr. Seb Zuloaga:
+
+https://deco3500-2019.slack.com/files/UL2TXCXK4/FP8011FPV/index.js?origin_team=TKWQTN6HK
+
+### Result
+![Login Page](https://user-images.githubusercontent.com/49197891/67073545-aeceff80-f1ca-11e9-83b9-be8de8dd5df6.png)
+![Ranking Page](https://user-images.githubusercontent.com/49197891/67073548-af679600-f1ca-11e9-979e-123ad911c505.png)
 
 # Testing Session 
 
@@ -377,9 +393,13 @@ When the quiz finishes, students are shown results from the session. You gain a 
 The chart shows the average score of some groups you might participate in. For example it might show that Interaction Design students had an average score of just below 60 in this session.
 If you refresh from here, you will be redirected to the login page. 
  
+Pleaser click the link below for more details.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype/_edit
 
 
 
+ 
 The key feature of our application is communicate between between teacher and student . That means we need to create a link between teacher's application and student's application . In order to solve this problem, we create a routes for both host and client . That is how to do it . 
 https://github.com/deco3500-2019/Apple_Pen/issues/6
 
