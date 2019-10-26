@@ -16,14 +16,6 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 ## Prototype Links
 
 1. InVision Prototype: https://projects.invisionapp.com/prototype/ck1ofp6ug00pnhk01q0zf9rcs/play
-
- We decided do not testing this InVision prototype in Week 11 . Because:
-* The main purpose of our concept is to let users use our website simply.
-* The way of interaction should be real-time and concise.
-* Students can know their results for the questions immediately. They should answer the questions step by step. The original one is too complicated to use.
-* Our final concept is more like an applet. It is short and sweet.
-* We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
-
 2. Figma prototype used for the user testing in Week 11: https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down
 3. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
  
@@ -158,15 +150,20 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-1-Stand-Up-(Week-9)
 
 We created components of the prototype by using Invision and Adobe Photoshop.
 ![invision](https://user-images.githubusercontent.com/49197891/67074772-1b4afe00-f1cd-11e9-9364-a49be486e6a3.png)
-### Students version:
 ![login Page Invision](https://user-images.githubusercontent.com/49197891/67075029-b47a1480-f1cd-11e9-99a0-cd22521c88be.png)
 ![different versions](https://user-images.githubusercontent.com/49197891/67075039-b93ec880-f1cd-11e9-9ef0-488ddbc8c360.png)
 ![Hover2](https://user-images.githubusercontent.com/49197891/67075050-bd6ae600-f1cd-11e9-9490-fcea4c796650.png)
-### Teachers version:
 ![Teacher1](https://user-images.githubusercontent.com/49197891/67075174-fe62fa80-f1cd-11e9-895a-c972e9e760e6.png)
 ![Teacher2](https://user-images.githubusercontent.com/49197891/67075179-ff942780-f1cd-11e9-980c-95cf0fe8de33.png)
 
-
+### Why we decided not to use it to do the test in week 11.
+* The main purpose of our concept is to let users use our website simply.
+* The way of interaction should be real-time and concise.
+* Students can know their results for the questions immediately. They should answer the questions step by step.
+We made it too complicated to use.
+* Our final concept is more like an applet. It is short and sweet.
+* We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
+* Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity.
 
 
 After we confirmed what our application would be, including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
