@@ -48,13 +48,43 @@ Pleaser click the link below for more details about the process of literature re
 
 Link: https://github.com/deco3500-2019/Apple_Pen/issues/2
 
-# Interview & Card Sorting
+# Interview
 
-We conducted interview which aims to investigate the real feedback and advice from our target user group. We write some potential questions and each of our team numbers must do at least one interview with the questions we wrote before . For more details of the process of the interview, please see 
-https://github.com/deco3500-2019/Apple_Pen/issues/1
+We conducted interview which aims to investigate the real feedback and advice from our target user group. 
+
+To construct interviews we must look at general design considerations (accross key interaction design, CSCW, emotional design issues) which is compounded by manifistation and genre specific issues to understand what considerations we must identify and understand with our research methods. Below are some relevant considerations that might be helpful for constructing specific research methods, e.g. interviews.
+1. People/groups/multi-user
+2. CSCW Considerations
+3. Context 
+4. Privacy/Security
+5. Technology
+7. Social
+8. Mobile
+9. Mobile Social
+10. Pursuasive computing
+
+### Potential Interview Questions
+
+* Can you come to think of any type of technologies you have used in a lecture before?
+* (To help - suggest asking:) What about kahoot.it, Google doc, twitter, open questions, solving problems on the blackboard/powerpoint (either individually or in groups), powerpoint in general, blackboard lecture, forums, google survey, etc.
+* From the technologies used - and in general - Do you participate in them? If not, why? If you do, what motivates you to participate? (1, 2, 3)
+* What do you think about them? Are they fun? Are they engaging? Do you think it helps you learn better? Why, why not?
+* In what way and to what extent do you feel that your participation gets paid off? Who do you think benefits from it? (1, 2)
+* Do you feel visible/valuable when participating? Do you think that is a good thing/appropriate? (6, 7)
+* How easily are these technologies adopted in the lecture? E.g. time to set up, perform actions, and distribute results? Do you think they should be better? (10)
+* To what extent do you think actions are represented in the system? How precise are they and do you feel that is appropriate? (16, 17)
+* Do you feel like there is enough room to correct your errors? (18)
+* What do you think about the responsiveness in these systems? Is it important? Why? (19)
+* How do you recognize the virtual presence of the others and their actions in class? Is the level visibility appropriate? How does that affect you? (23-29)
+* In these systems how much do you need to reveal about yourself and what do you think of it? Is it necessary? (37-40, 48-50). What do you usually respond?
+* Do they allow for anonymity? What do you think about that? Does it help your interaction or demotivate it? (51 - 56)
+* Do you bring laptops or phones or any other mobile devices for lectures? How much time do you spend on this kind of devices each during the lecture? Is the work your doing there relevant? (41, 42, 44)
+
+### Result
 
 In the process of interview, we found that it is a common phenomenon for college students to not participate pr inactive participate into the lecture because of theorical work is much more that practical work which further lead to interest losing and distraction. Also we asked about the opinion and feedback on existing in-class technology such as Kahoot. These feedback can help us to absorb the advantages and avoid the disadvantages on our design. 
 
+# Card Sorting
 Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
 https://github.com/deco3500-2019/Apple_Pen/issues/3
 
