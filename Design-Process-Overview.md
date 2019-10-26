@@ -88,16 +88,37 @@ Pleaser click the link below for more details about the process of interview.
 
 Link: https://github.com/deco3500-2019/Apple_Pen/issues/1
 
-# Card Sorting
-Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
-https://github.com/deco3500-2019/Apple_Pen/issues/3
+# Card Sorting & Generate Ideas & Establish Requirements
 
-# Generate Ideas & Establish Requirements
+In order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of them on a card . And then do card sorting on workshop in order to find relationship between datas . In this step we start generating specific ideas for our application we want to test . Including ideas on the technologies we want to use, user interfaces, potential interaction flows and key functions that our application might have . 
 
-Since we already have the concept of our application, in this step we start generating specific ideas for our application we want to test . Including ideas on the technologies we want to use, user interfaces, potential interaction flows and key functions that our application might have . 
-We generate a map draw on workshop in week 7, that is help us to identify the core requirements of our application . 
-For more details, please see  
-https://github.com/deco3500-2019/Apple_Pen/issues/4
+### Process 
+
+![WechatIMG239](https://user-images.githubusercontent.com/54489989/66455968-9b77b200-eaaf-11e9-8958-1f767293ef69.jpeg)
+![Requirements](https://user-images.githubusercontent.com/25436721/65656400-1928d000-e063-11e9-8401-9cca6391d24f.jpg)
+
+### Result
+
+Most important core component of our system:
+The ability to connect between a lecturer device and student device - Everyone connects to the lecturer -> Lecturer device is a locally hosted server which every student device connects to (clients). (Maybe node can be used for this?) Storing data can be done with simple JSON files since its just for prototyping purposes.
+
+First theme identified from users: Game element, competition
+
+Idea: Have a scoreboard at the end of each lecture
+Idea: The ability to create ranking groups, e.g rankings within a major, program etc -> introduces an additional element of comptetition, i.e between groups and within users of that group.
+Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
+Quick answers are rewarded
+After each question display you position on the scoreboard, and the number of people that have answered this question (real time update while answering -> people will feel stressed to answer more quickly)
+Each question have a time limit
+Second identified: Anonymity
+
+Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
+Second identified: Response
+
+Users will know if they answered correctly or not after the time limit on each question is over -> Because appriciated immidiate response and can compare progress on curriculum
+User habits with technologies:
+
+Teachers require easy setup and accesibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
 
 In this process, essential components have been found, including:
 1. Communication between lecture’s and student’s device. 
@@ -107,6 +128,8 @@ In this process, essential components have been found, including:
 5. Students must be able to answer on their phones.
 6. Students must be notified when the questions are asked. 
 7. Students should also be able to see their progress or results. 
+
+
 
 
 # Develop Prototype
