@@ -5,7 +5,7 @@ Based on the domain we choose and individual research we did, we set up our desi
 
 pleaser click the link below for more details on the poster.
 
-link: 
+link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 ## Poster
 
