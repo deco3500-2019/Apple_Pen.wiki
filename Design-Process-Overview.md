@@ -256,27 +256,11 @@ Interview | • UI design is simple and visualized • The feedback after execut
 TAM Table
 ![Imgur](https://i.imgur.com/4hLV59g.png)
 
-##### (Analysis is introduced in #17)
+Pleaser click the link below for more details.
 
-Before the testing session, we set up our testing plan, including the purpose, timetable and method . You can see more details here (https://github.com/deco3500-2019/Apple_Pen/issues/10)
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/18
 
-According to the testing plan, we decided to create a brand new prototype for testing . The reason why we do not use our initial prototype are:
-1. The main purpose of our concept is to let users use our website simply.
-2. The way of interaction should be real-time and concise.
-3. Students can know their results for the questions immediately. They should answer the questions step by step.
-The original one is too complicated to use.
-4. Our final concept is more like an applet. It is short and sweet.
-5. We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
-
-Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity. 
-
-There is the link of our final prototype (https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down)
-
-What feedback we want to get from users?
--we want to test about the operation flow and functionality of the website, and get the feedback about the UI design, website structure and user experience. 
-
-What is the aim for the testing?
--by conducting the testing, we aim to test the usability of the technique of the website by observe the interaction between the use and the interface. We also aim to build a bridge between the use and developer, the user and the app in the first stage, which encourage the communication and comeuppance more creative ideas. 
+https://github.com/deco3500-2019/Apple_Pen/issues/10
 
 # Evaluation 
 
