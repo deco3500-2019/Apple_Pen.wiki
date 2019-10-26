@@ -158,7 +158,7 @@ We created components of the prototype by using Invision and Adobe Photoshop.
 ![Teacher1](https://user-images.githubusercontent.com/49197891/67075174-fe62fa80-f1cd-11e9-895a-c972e9e760e6.png)
 ![Teacher2](https://user-images.githubusercontent.com/49197891/67075179-ff942780-f1cd-11e9-980c-95cf0fe8de33.png)
 
-### Why we decided not to use it to do the test in week 11.
+### Why we decided not to use it to do the test.
 * The main purpose of our concept is to let users use our website simply.
 * The way of interaction should be real-time and concise.
 * Students can know their results for the questions immediately. They should answer the questions step by step.
@@ -179,6 +179,41 @@ After we confirmed what our application would be, including functionalities & in
 https://github.com/deco3500-2019/Apple_Pen/issues/8
 
 # Testing Session 
+
+In the testing session, we want to test about the operation flow and functionality of the website, and get the feedback about the UI design, website structure and user experience.
+
+### Aim 
+By conducting the testing, we aim to test the usability of the technique of the website by observe the interaction between the user and the interface. We also aim to build a bridge between the user and developer, the user and the app in the first stage, which encourage the communication and come up more creative ideas.
+
+### Methods
+* Observation
+We observe the testing process and write down the observation notes , including the efficiency of user completed the task, the fluency of user navigates the app, the emotion of user during the process, etc.
+
+* TAM
+After users complete three tasks, we asked the users to complete a TAM. It is used to get the feedback from user about the functionality, practicality and effectivity. Through the TAM, it helps us to view the feedback more efficiently and synthetically.
+
+* Benchmark
+One person from our group who is familiar with the prototype will be the expert. The user will need to complete one round of puzzle game and find the description about the corresponding location.
+
+Following data will be recorded:
+
+a) Time to complete
+
+b) Record error count
+
+Multiple tests needed. ( 4 minimum)
+
+The data will be recorded in a spreadsheet and will create a box and whisker based on the data we collect.
+
+* Interview
+We also gave the user a short interview based on their testing performance and the TAM result. Other questions can be included:
+
+1. What features in our website impressed you the most?
+2. What new features you think can be add into the website to make it user friendly?
+3. Do you find any features which is meaningless that can be possibly delete?
+4. Which step confused you the most? Do you have suggestions for your confusion?
+
+These open questions aim to getting the further user experience according to the testing process.
 
 Before the testing session, we set up our testing plan, including the purpose, timetable and method . You can see more details here (https://github.com/deco3500-2019/Apple_Pen/issues/10)
 
