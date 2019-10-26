@@ -264,11 +264,39 @@ https://github.com/deco3500-2019/Apple_Pen/issues/10
 
 # Evaluation 
 
-Raw data we received from testing session (https://github.com/deco3500-2019/Apple_Pen/issues/18)
+### Analysis Raw Data
 
-In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. The reason why we do this change is most of participants felt confused about the text. It causes the misunderstanding that it is the system delay. Also, user advised that they want to have access to personal score too. Based on the feedback, we adjust our interface. For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
+We test 4 people in total to let them do 2 tasks and interview after doing tasks.
+(Based on the raw material from the testing #18 )
 
-Based on some small changed on the final prototype, our application will make the same change as well . 
+#### Origin Prototype:
+
+#### Waiting Page
+![Imgur](https://i.imgur.com/lARhfSBm.png) 
+
+During the task, two of the participants clicking the screen on the “quiz loading” page and they explained in the interview that the text of "Quiz Loading" makes them confused since they felt it like this is more like the system is loading the quiz. However, when students in this page, lecturer is explaining or teaching in lecture. In another word, lecturer has not released a new question at that moment. In this case, we decide to change the "Quiz Loading" to **"Focus on class now please"**.
+
+#### Quiz Page
+
+![Imgur](https://i.imgur.com/ds2o1gRm.png) ![Imgur](https://i.imgur.com/5FGmOqVm.png)
+There are three participants kept clicking the screen after selecting an answer which is not the step of completing the tasks. The waiting time after selection of the answer makes them feel confused and have no idea about how much time left for answering after they knew the waiting time is the time limit for answering the question. So we will let the time countdown dynamic shows the remaining time in the final prototype. 
+
+#### Scoreboard
+
+![Imgur](https://i.imgur.com/OcKylTLm.png)
+
+One of them asked a really good question that we have not realised before which is about the amount of the majors in the scoreboard. If there are more than 4 majors, it can be hard to view the chart on the mobile phone. In this case, we are going to only show the top three major in the end. Moreover, an additional personal ranking or score being shown in this page will be more motivated for them to engage in the class. 
+
+#### Class Finish Notification
+
+![Imgur](https://i.imgur.com/BWJThQ8m.png)
+First, one of the participants thought the button for checking the scoreboard is not obvious enough. And after our group discussion, we decided to remove this page and lecturer telling students the class is over instead.
+
+### Result 
+
+In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. The reason why we do this change is most of participants felt confused about the text. It causes the misunderstanding that it is the system delay. Also, user advised that they want to have access to personal score too. Based on the feedback, we adjust our interface. 
+
+For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
 
 # Start Work On Application 
 
