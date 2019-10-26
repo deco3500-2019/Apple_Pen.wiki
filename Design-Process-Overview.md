@@ -84,6 +84,10 @@ To construct interviews we must look at general design considerations (accross k
 
 In the process of interview, we found that it is a common phenomenon for college students to not participate pr inactive participate into the lecture because of theorical work is much more that practical work which further lead to interest losing and distraction. Also we asked about the opinion and feedback on existing in-class technology such as Kahoot. These feedback can help us to absorb the advantages and avoid the disadvantages on our design. 
 
+Pleaser click the link below for more details about the process of interview.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/1
+
 # Card Sorting
 Next, in order to find some insights from the feedbacks we received from interviewee . we analize our raw data and write each of it on a card . And then do card sorting on workshop in order to find relationship between datas . For more details, please see  
 https://github.com/deco3500-2019/Apple_Pen/issues/3
