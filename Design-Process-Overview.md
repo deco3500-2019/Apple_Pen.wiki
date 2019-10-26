@@ -120,26 +120,26 @@ User habits with technologies:
 
 # Stand Up (Week 9)
 
-Major Achievements in past 2 weeks
+### Major Achievements in past 2 weeks
 1. The collection of raw data
 2. Setting up workflow on Github via issues for documentation purposes and tracking
 3. Mapping out requirements for our project on a big piece of paper, 
 
-Individual contribution to above
+### Individual contribution to above
 1. Each person has on their own conducted research in forms of interviews
 2. One person has also done more academic research, i.e. reading more papers on existing systems, 
 3. Listing out design considerations we can form our interviews around and try to answers specific questions. 
 
-Next steps
+### Next steps
 1. Analyse data gathered from research.
 2. Based on that, generate ideas/specifics on our system we want to test
 3. Find way to test those ideas in cost effective way
 4. Test.
 
-Individual Contribution for next steps
+### Individual Contribution for next steps
 1. We will do several workshops where we as a group perform the above steps in order
 
-Concerns
+### Concerns
 1. Worried about progress during mid-sem.
 
 Pleaser click the link below for more details.
