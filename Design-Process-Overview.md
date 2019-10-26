@@ -17,7 +17,7 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 1. InVision Prototype: https://github.com/deco3500-2019/Apple_Pen/issues/8
 
- We decided do not testing the prototype in Week 11 . Because:
+ We decided do not testing this InVision prototype in Week 11 . Because:
 * The main purpose of our concept is to let users use our website simply.
 * The way of interaction should be real-time and concise.
 * Students can know their results for the questions immediately. They should answer the questions step by step. The original one is too complicated to use.
