@@ -100,6 +100,7 @@ In order to find some insights from the feedbacks we received from interviewee .
 Pleaser click the link below for more details of this process.
 
 Link: https://github.com/deco3500-2019/Apple_Pen/issues/3
+
 https://github.com/deco3500-2019/Apple_Pen/issues/4
 
 ### Result
@@ -124,18 +125,6 @@ Second identified: Response
 
 User habits with technologies:
 1. Teachers require easy setup and accesibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
-
-In this process, essential components have been found, including:
-1. Communication between lecture’s and student’s device. 
-2. Lecturer must be easily ask question through interface.
-3. Student must be able to easily answer the questions.
-4. Lecturer should be able to easily collect the answer in an informative way. 
-5. Students must be able to answer on their phones.
-6. Students must be notified when the questions are asked. 
-7. Students should also be able to see their progress or results. 
-
-
-
 
 # Develop Prototype
 
