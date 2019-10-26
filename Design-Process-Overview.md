@@ -3,6 +3,12 @@
 
 Based on the domain we choose and individual research we did, we set up our design concept--Quiz Room . Teachers will post quizzes on the web-based terminal of the Quiz Room. The students will receive and answer the quiz through their mobile devices. A scoring system will keep tracking of the student’s scores during the lecture and calculate the top three majors’ scores and show on the scoreboard. Lecture continuous as normal after a specific time limit until a new question is prompted. It can be used to facilitate teachers’ need a to track the progress of the class, mark attendance, quiz performance, individually and as a class.
 
+pleaser click the link below for more details on the poster.
+
+link: 
+
+## Poster
+
 ![Social_poster](https://user-images.githubusercontent.com/54489989/67542013-61084900-f72e-11e9-816c-c285440ba67b.jpg) 
 
 # Literature Review
