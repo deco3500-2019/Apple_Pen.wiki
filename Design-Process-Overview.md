@@ -15,8 +15,8 @@ link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 ## Prototype Links
 
-1. InVision Prototype: 
-2. Figma prototype used for the user testing in Week 11:
+1. InVision Prototype: https://github.com/deco3500-2019/Apple_Pen/issues/8
+2. Figma prototype used for the user testing in Week 11: 
 3. Final, proof of concept prototype as exhibited in the Week 13 showcase: 
  
 # Literature Review
