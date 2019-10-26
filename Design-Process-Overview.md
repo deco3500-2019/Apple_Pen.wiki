@@ -194,6 +194,13 @@ https://deco3500-2019.slack.com/files/UL2TXCXK4/FP8011FPV/index.js?origin_team=T
 ![Login Page](https://user-images.githubusercontent.com/49197891/67073545-aeceff80-f1ca-11e9-83b9-be8de8dd5df6.png)
 ![Ranking Page](https://user-images.githubusercontent.com/49197891/67073548-af679600-f1ca-11e9-979e-123ad911c505.png)
 
+Pleaser click the link below for more details on the poster.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/19
+
+https://github.com/deco3500-2019/Apple_Pen/issues/13
+
+
 # Testing Session 
 
 In the testing session, we want to test about the operation flow and functionality of the website, and get the feedback about the UI design, website structure and user experience.
@@ -396,6 +403,10 @@ If you refresh from here, you will be redirected to the login page.
 Pleaser click the link below for more details.
 
 Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype/_edit
+
+https://github.com/deco3500-2019/Apple_Pen/issues/11
+
+https://github.com/deco3500-2019/Apple_Pen/issues/16
 
 
 
