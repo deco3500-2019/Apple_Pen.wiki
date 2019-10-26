@@ -279,6 +279,7 @@ During the task, two of the participants clicking the screen on the “quiz load
 #### Quiz Page
 
 ![Imgur](https://i.imgur.com/ds2o1gRm.png) ![Imgur](https://i.imgur.com/5FGmOqVm.png)
+
 There are three participants kept clicking the screen after selecting an answer which is not the step of completing the tasks. The waiting time after selection of the answer makes them feel confused and have no idea about how much time left for answering after they knew the waiting time is the time limit for answering the question. So we will let the time countdown dynamic shows the remaining time in the final prototype. 
 
 #### Scoreboard
@@ -290,13 +291,42 @@ One of them asked a really good question that we have not realised before which 
 #### Class Finish Notification
 
 ![Imgur](https://i.imgur.com/BWJThQ8m.png)
+
 First, one of the participants thought the button for checking the scoreboard is not obvious enough. And after our group discussion, we decided to remove this page and lecturer telling students the class is over instead.
 
 ### Result 
 
 In the evaluation process, we analyse the raw data, including the observation, interview and TAM result . We do a little bit change to make our application suitable. For example, the text on the loading page, we change it from "Quiz loading......" to "Focus on class now please" , etc. The reason why we do this change is most of participants felt confused about the text. It causes the misunderstanding that it is the system delay. Also, user advised that they want to have access to personal score too. Based on the feedback, we adjust our interface. 
 
-For more details, please see (https://github.com/deco3500-2019/Apple_Pen/issues/17)
+Pleaser click the link below for more details.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/17
+
+# Stand Up (Week 11)
+
+### Major Achievements in past 2 weeks
+
+1. Generated specific ideas that we can prototype and test
+2. Started developing user interface prototype for testing (using Figma)
+3. started work on functional aspects. Coding in react and node.js (express). Enabling communication between a hosts (teacher) and clients (students) device.
+
+### Individual contribution to above
+1. Everyone participated in brainstorming/cardsorting session to come up with ideas
+working seperately during the midsem on prototype
+
+### Next steps
+1. Test user interface prototype
+2. Finish building the functional prototype based on feedback from user tests
+
+### Individual Contribution for next steps
+1. We will do several workshops where we as a group perform the above steps in order
+
+### Concerns
+1. We're behind schedule. Need help with structuring application.
+
+Pleaser click the link below for more details.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-2-Stand-Up-(Week-11)
 
 # Start Work On Application 
 
