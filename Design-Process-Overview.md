@@ -126,6 +126,31 @@ Second identified: Response
 User habits with technologies:
 1. Teachers require easy setup and accesibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
 
+# Stand Up (Week 9)
+
+Major Achievements in past 2 weeks
+1. The collection of raw data
+2. Setting up workflow on Github via issues for documentation purposes and tracking
+3. Mapping out requirements for our project on a big piece of paper, #1
+
+Individual contribution to above
+1. Each person has on their own conducted research in forms of interviews
+2. One person has also done more academic research, i.e. reading more papers on existing systems, #2
+3. Listing out design considerations we can form our interviews around and try to answers specific questions. #1
+
+Next steps
+1. Analyse data gathered from research.
+2. Based on that, generate ideas/specifics on our system we want to test
+3. Find way to test those ideas in cost effective way
+4. Test.
+
+Individual Contribution for next steps
+1. We will do several workshops where we as a group perform the above steps in order
+
+Concerns
+1. Worried about progress during mid-sem.
+
+
 # Develop Prototype
 
 After we confirmed what our application would be, including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
