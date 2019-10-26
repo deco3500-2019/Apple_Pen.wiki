@@ -3,9 +3,9 @@
 
 Based on the domain we choose and individual research we did, we set up our design concept--Quiz Room . Teachers will post quizzes on the web-based terminal of the Quiz Room. The students will receive and answer the quiz through their mobile devices. A scoring system will keep tracking of the student’s scores during the lecture and calculate the top three majors’ scores and show on the scoreboard. Lecture continuous as normal after a specific time limit until a new question is prompted. It can be used to facilitate teachers’ need a to track the progress of the class, mark attendance, quiz performance, individually and as a class.
 
-pleaser click the link below for more details on the poster.
+Pleaser click the link below for more details on the poster.
 
-link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
+Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 ## Poster
 
@@ -29,7 +29,7 @@ link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
  
 # Literature Review
 
-Through literature review(https://github.com/deco3500-2019/Apple_Pen/issues/2), we found following factors that effect active participation in large class. 
+Further investigation of problem domain through reading current academic literature, we found following factors that effect active participation in large class. 
 1. Even though PowerPoint are not the most revolutionising in terms of technology —- When done right, the addition of colours, pictures and sound makes it a productive pedological approach. 
 2. People remember about 75% of what they see, hear and do simultaneously —- full engagement is key. 
 3. Student that lack pedagogical technologies are creatively inferior that the ones who do not. 
@@ -43,6 +43,10 @@ And also, there are existing solutions which included in literature that can pot
 3. Twitter in the classroom. 
 4. Evaluation of computer tools for idea generation and team formation in project-based learning. 
 5. BreakoutEDU is an educational gam platform which is full fo all kinds of highly compelling and visually simulating media. 
+
+Pleaser click the link below for more details about the process of literature review.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/2
 
 # Interview & Card Sorting
 
