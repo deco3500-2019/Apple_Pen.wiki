@@ -148,6 +148,8 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-1-Stand-Up-(Week-9)
 
 # Medium Fidelity Prototype Development
 
+### Invision Prototype
+
 We created components of the prototype by using Invision and Adobe Photoshop.
 ![invision](https://user-images.githubusercontent.com/49197891/67074772-1b4afe00-f1cd-11e9-9364-a49be486e6a3.png)
 ![login Page Invision](https://user-images.githubusercontent.com/49197891/67075029-b47a1480-f1cd-11e9-99a0-cd22521c88be.png)
@@ -164,6 +166,13 @@ We made it too complicated to use.
 * Our final concept is more like an applet. It is short and sweet.
 * We considered that if we used this Invision Prototype to test our participants, the result might be inaccurate. Because the design didn't meet the demand of our concept.
 * Therefore, we chose to rebuild a more concise prototype by using Figma and used this prototype to do the evaluation activity.
+
+Pleaser click the link below for more details.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/8
+
+### Figma Prototype 
+
 
 
 After we confirmed what our application would be, including functionalities & interaction flow. In this step, we are working on design part. More specifically, the high fidelity prototype .  This prototype will focus on the interaction flow and interface of both host and client applications . For more details of this prototype, please see 
