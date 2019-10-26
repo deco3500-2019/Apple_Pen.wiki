@@ -11,6 +11,14 @@ link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 ![Social_poster](https://user-images.githubusercontent.com/54489989/67542013-61084900-f72e-11e9-816c-c285440ba67b.jpg) 
 
+# Prototype - Related 
+
+## Prototype Links
+
+1. InVision Prototype: 
+2. Figma prototype used for the user testing in Week 11:
+3. Final, proof of concept prototype as exhibited in the Week 13 showcase: 
+ 
 # Literature Review
 
 Through literature review(https://github.com/deco3500-2019/Apple_Pen/issues/2), we found following factors that effect active participation in large class. 
