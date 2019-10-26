@@ -408,37 +408,10 @@ https://github.com/deco3500-2019/Apple_Pen/issues/11
 
 https://github.com/deco3500-2019/Apple_Pen/issues/16
 
+# Project Summary
 
+Our selected domain became: “Learning in classrooms”. In this project we will look at how mobile and social technologies can facilitate and improve interactions and engagement among students and teachers in a classroom setting.
 
- 
-The key feature of our application is communicate between between teacher and student . That means we need to create a link between teacher's application and student's application . In order to solve this problem, we create a routes for both host and client . That is how to do it . 
-https://github.com/deco3500-2019/Apple_Pen/issues/6
+Based on our own previous experiences we generally agreed that for the most part, the technologies used in the classroom usually consists of chalk blackboard or simple slideware (e.g. powerpoint), which, for us at least, often becomes quite dull. And unless the teacher actively encourages students to engage in interacting with each other, whether it be asking open questions or forming groups to do problem solving, etc. (which can also be socially intimidating for some individuals), there isn’t really too much interactions going on in a classroom. So we decided to dig a little deeper into this, finding out if there is data that supports our suspicions, what effect interactions has on learning and if there exists such solutions - what worked and what didn’t?
 
-Another feature of our application is allow host post a question with answers and client will receive the question and answer it . The system will check client's choice and sent the results back to the host . In order to achieve this functionality, the question and answers should be stored on the server database . Here is the solution.
-https://github.com/deco3500-2019/Apple_Pen/issues/7
-
-As the project goes on, this solution may not a good idea when many users are accessing and overwriting to the same file . So that, we rewrite persistent data structure to cater for this situation. (https://github.com/deco3500-2019/Apple_Pen/issues/14)
-
-We also need a method to maintaining json file for each new user entering the application.
-(https://github.com/deco3500-2019/Apple_Pen/issues/9)
-
-As we already found some solutions to achieve the main features of our application, it is time to focus on the interfaces of the application. At the beginning of this process, we suffer some obstacles because some of our team numbers are not good at react. So that, we find an online tutorial for them 
-(https://reactjs.org/)
-(https://material-ui.com/getting-started/usage/), they spend some time to learn it. After learning how to use react to build a webpage. Everyone design and develop at least one page of the application . In the developing process, we also have some environment issues . The solution of this problem is find a online sandbox to develop the webpage. (https://codesandbox.io/dashboard)
-
-Before the testing process, we all compete our own work.
-Including:
-1. Teacher Screen(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/11
-2. Teacher Screen-Result & Chart(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/16
-3. Student Screen-Loin Page & Ranking Page(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/19
-4. Student Screen-Quiz Interaction(Frontend) -- https://github.com/deco3500-2019/Apple_Pen/issues/13
-
-Then we add functionalities into pages with methods I already mentioned at the start of this part . Basically, just create a link between teacher screen and student screen . For more details, please see links below.
-1. Teachers Screen(Backend Functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/15
-2. Student Screen(Backend functionality) -- https://github.com/deco3500-2019/Apple_Pen/issues/12
-
-# Final Demonstration
-
-In week 13, we test our final prototype on workshop, which is very successful. 
-
-Here is the link of final prototype: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
+During the whole process, the solution we offer is an application called “Quiz Room”. Basically, this application consists of client part & host part. Teacher can edit and send questions through the host part, and then student will receive the questions and can answer it through the client part. The feedback will return to the host part and when the session closed by teacher, the student will receive their finally result.
