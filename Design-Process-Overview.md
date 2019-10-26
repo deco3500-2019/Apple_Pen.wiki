@@ -97,6 +97,11 @@ In order to find some insights from the feedbacks we received from interviewee .
 ![WechatIMG239](https://user-images.githubusercontent.com/54489989/66455968-9b77b200-eaaf-11e9-8958-1f767293ef69.jpeg)
 ![Requirements](https://user-images.githubusercontent.com/25436721/65656400-1928d000-e063-11e9-8401-9cca6391d24f.jpg)
 
+Pleaser click the link below for more details of this process.
+
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/3
+https://github.com/deco3500-2019/Apple_Pen/issues/4
+
 ### Result
 
 Most important core component of our system:
@@ -104,21 +109,21 @@ The ability to connect between a lecturer device and student device - Everyone c
 
 First theme identified from users: Game element, competition
 
-Idea: Have a scoreboard at the end of each lecture
-Idea: The ability to create ranking groups, e.g rankings within a major, program etc -> introduces an additional element of comptetition, i.e between groups and within users of that group.
-Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
-Quick answers are rewarded
-After each question display you position on the scoreboard, and the number of people that have answered this question (real time update while answering -> people will feel stressed to answer more quickly)
-Each question have a time limit
+1. Idea: Have a scoreboard at the end of each lecture
+2. Idea: The ability to create ranking groups, e.g rankings within a major, program etc -> introduces an additional element of comptetition, i.e between groups and within users of that group.
+3. Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
+4. Quick answers are rewarded
+5. After each question display you position on the scoreboard, and the number of people that have answered this question (real time update while answering -> people will feel stressed to answer more quickly)
+6. Each question have a time limit
+
 Second identified: Anonymity
+1. Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
 
-Public ranking boards only show "fake" names that a user can choose -> users can be anonimous and the game is still "chill"
 Second identified: Response
+1. Users will know if they answered correctly or not after the time limit on each question is over -> Because appriciated immidiate response and can compare progress on curriculum
 
-Users will know if they answered correctly or not after the time limit on each question is over -> Because appriciated immidiate response and can compare progress on curriculum
 User habits with technologies:
-
-Teachers require easy setup and accesibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
+1. Teachers require easy setup and accesibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
 
 In this process, essential components have been found, including:
 1. Communication between lecture’s and student’s device. 
