@@ -235,6 +235,7 @@ https://github.com/deco3500-2019/Apple_Pen/issues/16
 # Poster
 
 ![Imgur](https://i.imgur.com/kZ4peZTm.jpg)
+https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
 
 # Summary
 
