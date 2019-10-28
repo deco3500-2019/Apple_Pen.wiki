@@ -108,6 +108,8 @@ The rest of the time, Jane prefers to ask her friend and get the correct answer 
 ## Storyboard
 ![storyboard](https://user-images.githubusercontent.com/49197891/67650233-edfa0f00-f987-11e9-8c4c-49250b3c7db6.png)
 
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/20
+
 # Stand Up (Week 9)
 
 Pleaser click the link below for more details.
