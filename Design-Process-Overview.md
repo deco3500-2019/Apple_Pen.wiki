@@ -4,7 +4,8 @@
 Based on the domain we choose and research we did, we generated our design concept: Quiz Room. Teachers will post questions on the web-based user interface that is part of the application. The students will receive and answer the quiz questions through an app on their mobile devices, which makes up the second part of the application. A scoring system will keep track of the student’s scores during the lecture and calculate the top three majors’ scores and show it on a scoreboard when the teacher terminates the quiz session. Questions can be made and posted at any time throughout the lecture. Each question is accompanied by a time limit, which enhances the game-feel of the application. It can also be used to facilitate teachers’ need to track the progress of the class, mark attendance, quiz performance, individually and as a class. 
 
 # Target Audience
- 
+Quiz Room faces lecturing students and lecturers. It can be used in the University and high school or any large-scaled class.
+
 # Research
 ## Literature Review
 
