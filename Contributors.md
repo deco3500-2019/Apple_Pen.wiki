@@ -34,7 +34,7 @@
 
 ### Scott Gullaksen
 1. Setting up the github issues to track worklflow, progression and documentation
-2. Conducted User Interviews (#1) and thorough academic research (#2)
+2. Conducted User [Interviews](https://github.com/deco3500-2019/Apple_Pen/issues/1), and thorough [academic research](https://github.com/deco3500-2019/Apple_Pen/issues/2)
 3. Prepared, documented and performed team stand-ups. ([week9](https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-1-Stand-Up-(Week-9)), [week11](https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-2-Stand-Up-(Week-11)))
 4. Participated in requirement establishment and card sorting session, and documented both [here](https://github.com/deco3500-2019/Apple_Pen/issues/4) and [here](https://github.com/deco3500-2019/Apple_Pen/issues/3)
 5. Initiated and participated in workshop to allocate tasks and teach rest of the team React
