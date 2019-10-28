@@ -90,6 +90,7 @@ User habits with technologies:
 1. Teachers require easy setup and accessibility and students always bring laptops and phones -> We are going to use a web app. Users like this aspect of kahoot.
 # Design Tool
 Based on the feedback of the interview and the card sorting result, we have gained some essential insights from our research. We have already confirmed our design concept for the Quiz Room and set our target users as high school students, college students, and lecturers. Then, we created three different personas for different user groups and set two possible scenarios for our design (including one fringe scenario). We also drew a storyboard to help us make the design concept more intuitive and clearer.
+Link: https://github.com/deco3500-2019/Apple_Pen/issues/20
 
 # Medium Fidelity Prototype Development
 
