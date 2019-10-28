@@ -24,3 +24,9 @@
 3. Design Process Overview(https://github.com/deco3500-2019/Apple_Pen/wiki/Design-Process-Overview)
 4. Teachers Page Frontend(https://github.com/deco3500-2019/Apple_Pen/issues/11) 
 5. Project Summary(https://github.com/deco3500-2019/Apple_Pen/wiki)
+
+### Nian Liu
+1. User research & Evaluation
+2. Persona & Scenario & Storyboard
+3. Invision prototype design (https://github.com/deco3500-2019/Apple_Pen/issues/8)
+4. Student Login Page & Ranking Page Frontend (https://github.com/deco3500-2019/Apple_Pen/issues/19)
