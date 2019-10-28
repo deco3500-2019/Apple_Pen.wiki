@@ -27,7 +27,7 @@
 
 ### Nian Liu
 1. User research & Evaluation
-2. Ideation 
+2. Ideation & Design solution
 3. Persona & Scenario & Storyboard (https://github.com/deco3500-2019/Apple_Pen/issues/20)
 4. Invision prototype design (https://github.com/deco3500-2019/Apple_Pen/issues/8)
 5. Student Login Page & Ranking Page Frontend (https://github.com/deco3500-2019/Apple_Pen/issues/19)
