@@ -232,6 +232,10 @@ https://github.com/deco3500-2019/Apple_Pen/issues/11
 
 https://github.com/deco3500-2019/Apple_Pen/issues/16
 
+# Poster
+
+![Imgur](https://i.imgur.com/kZ4peZTm.jpg)
+
 # Summary
 
 During the whole process, the solution we offer is an application called “Quiz Room”. This application consists of a client part & the most part. The teacher can edit and send questions through the host part, and then the student will receive the questions and can answer it through the client part. The feedback will return to the host part and when the session closed by the teacher, the student will receive their final result.
