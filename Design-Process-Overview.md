@@ -1,23 +1,7 @@
 
-# Design Concept & Poster
+# Design Concept
 
-Based on the domain we choose and individual research we did, we set up our design concept--Quiz Room . Teachers will post quizzes on the web-based terminal of the Quiz Room. The students will receive and answer the quiz through their mobile devices. A scoring system will keep tracking of the student’s scores during the lecture and calculate the top three majors’ scores and show on the scoreboard. Lecture continuous as normal after a specific time limit until a new question is prompted. It can be used to facilitate teachers’ need a to track the progress of the class, mark attendance, quiz performance, individually and as a class.
-
-Pleaser click the link below for more details on the poster.
-
-Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Conference-Poster
-
-## Poster
-
-![Social_poster](https://user-images.githubusercontent.com/54489989/67542013-61084900-f72e-11e9-816c-c285440ba67b.jpg) 
-
-# Prototype - Related 
-
-## Prototype Links
-
-1. InVision Prototype: https://projects.invisionapp.com/prototype/ck1ofp6ug00pnhk01q0zf9rcs/play
-2. Figma prototype used for the user testing in Week 11: https://www.figma.com/proto/jniZkKkOKAcr6rycUOIAYf/Quiz_room?node-id=1%3A2&scaling=scale-down
-3. Final, proof of concept prototype as exhibited in the Week 13 showcase: https://github.com/deco3500-2019/Apple_Pen/wiki/Final-Prototype
+Based on the domain we choose and research we did, we generated our design concept: Quiz Room . Teachers will post questions on the web-based user interface that is part of the application. The students will receive and answer the quiz questions through an app on their mobile devices, which makes up the second part of the application. A scoring system will keep track of the student’s scores during the lecture and calculate the top three majors’ scores and show it on a scoreboard when the teacher terminates the quiz session. Questions can be made and posted at any time throughout the lecture. Each question is axccompinied by a time limit, which enhances the game-feel of the application. It can also be used to facilitate teachers’ need a to track the progress of the class, mark attendance, quiz performance, individually and as a class. 
  
 # Literature Review
 
@@ -54,23 +38,6 @@ To construct interviews we must look at general design considerations (accross k
 8. Mobile
 9. Mobile Social
 10. Pursuasive computing
-
-### Potential Interview Questions
-
-* Can you come to think of any type of technologies you have used in a lecture before?
-* (To help - suggest asking:) What about kahoot.it, Google doc, twitter, open questions, solving problems on the blackboard/powerpoint (either individually or in groups), powerpoint in general, blackboard lecture, forums, google survey, etc.
-* From the technologies used - and in general - Do you participate in them? If not, why? If you do, what motivates you to participate? (1, 2, 3)
-* What do you think about them? Are they fun? Are they engaging? Do you think it helps you learn better? Why, why not?
-* In what way and to what extent do you feel that your participation gets paid off? Who do you think benefits from it? (1, 2)
-* Do you feel visible/valuable when participating? Do you think that is a good thing/appropriate? (6, 7)
-* How easily are these technologies adopted in the lecture? E.g. time to set up, perform actions, and distribute results? Do you think they should be better? (10)
-* To what extent do you think actions are represented in the system? How precise are they and do you feel that is appropriate? (16, 17)
-* Do you feel like there is enough room to correct your errors? (18)
-* What do you think about the responsiveness in these systems? Is it important? Why? (19)
-* How do you recognize the virtual presence of the others and their actions in class? Is the level visibility appropriate? How does that affect you? (23-29)
-* In these systems how much do you need to reveal about yourself and what do you think of it? Is it necessary? (37-40, 48-50). What do you usually respond?
-* Do they allow for anonymity? What do you think about that? Does it help your interaction or demotivate it? (51 - 56)
-* Do you bring laptops or phones or any other mobile devices for lectures? How much time do you spend on this kind of devices each during the lecture? Is the work your doing there relevant? (41, 42, 44)
 
 ### Result
 
@@ -120,28 +87,6 @@ User habits with technologies:
 
 # Stand Up (Week 9)
 
-### Major Achievements in past 2 weeks
-1. The collection of raw data
-2. Setting up workflow on Github via issues for documentation purposes and tracking
-3. Mapping out requirements for our project on a big piece of paper, 
-
-### Individual contribution to above
-1. Each person has on their own conducted research in forms of interviews
-2. One person has also done more academic research, i.e. reading more papers on existing systems, 
-3. Listing out design considerations we can form our interviews around and try to answers specific questions. 
-
-### Next steps
-1. Analyse data gathered from research.
-2. Based on that, generate ideas/specifics on our system we want to test
-3. Find way to test those ideas in cost effective way
-4. Test.
-
-### Individual Contribution for next steps
-1. We will do several workshops where we as a group perform the above steps in order
-
-### Concerns
-1. Worried about progress during mid-sem.
-
 Pleaser click the link below for more details.
 
 Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-1-Stand-Up-(Week-9)
@@ -151,12 +96,6 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-1-Stand-Up-(Week-9)
 ### Invision Prototype
 
 We created components of the prototype by using Invision and Adobe Photoshop.
-![invision](https://user-images.githubusercontent.com/49197891/67074772-1b4afe00-f1cd-11e9-9364-a49be486e6a3.png)
-![login Page Invision](https://user-images.githubusercontent.com/49197891/67075029-b47a1480-f1cd-11e9-99a0-cd22521c88be.png)
-![different versions](https://user-images.githubusercontent.com/49197891/67075039-b93ec880-f1cd-11e9-9ef0-488ddbc8c360.png)
-![Hover2](https://user-images.githubusercontent.com/49197891/67075050-bd6ae600-f1cd-11e9-9490-fcea4c796650.png)
-![Teacher1](https://user-images.githubusercontent.com/49197891/67075174-fe62fa80-f1cd-11e9-895a-c972e9e760e6.png)
-![Teacher2](https://user-images.githubusercontent.com/49197891/67075179-ff942780-f1cd-11e9-980c-95cf0fe8de33.png)
 
 ### Why we decided not to use it to do the test.
 * The main purpose of our concept is to let users use our website simply.
@@ -327,26 +266,6 @@ Link: https://github.com/deco3500-2019/Apple_Pen/issues/17
 
 # Stand Up (Week 11)
 
-### Major Achievements in past 2 weeks
-
-1. Generated specific ideas that we can prototype and test
-2. Started developing user interface prototype for testing (using Figma)
-3. started work on functional aspects. Coding in react and node.js (express). Enabling communication between a hosts (teacher) and clients (students) device.
-
-### Individual contribution to above
-1. Everyone participated in brainstorming/cardsorting session to come up with ideas
-working seperately during the midsem on prototype
-
-### Next steps
-1. Test user interface prototype
-2. Finish building the functional prototype based on feedback from user tests
-
-### Individual Contribution for next steps
-1. We will do several workshops where we as a group perform the above steps in order
-
-### Concerns
-1. We're behind schedule. Need help with structuring application.
-
 Pleaser click the link below for more details.
 
 Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-2-Stand-Up-(Week-11)
@@ -354,51 +273,6 @@ Link: https://github.com/deco3500-2019/Apple_Pen/wiki/Sprint-2-Stand-Up-(Week-11
 # High Fidelity Prototype
 
 The key feature of this prototype is communicate between between teacher and student. That means we need to create a link between teacher's page and student's page. This is a fully functioned prototype . The prototype was developed mainly for androids and laptop, so the UI might differ slightly on some mobile devices. It should be fairly consistent on all laptops using chrome.
-
-### Teachers Page Interface 
-
-![Screen Shot 2019-10-14 at 18 42 18](https://user-images.githubusercontent.com/54164614/66747747-9c9e4a00-eec8-11e9-8a97-f2569251b364.png)
-![Screen Shot 2019-10-14 at 18 42 58](https://user-images.githubusercontent.com/54164614/66747753-a0ca6780-eec8-11e9-89ef-2a367c4b1489.png)
-![Screen Shot 2019-10-14 at 18 43 15](https://user-images.githubusercontent.com/54164614/66747759-a32cc180-eec8-11e9-8ebf-f62526d897b6.png)
-![Screen Shot 2019-10-14 at 18 44 21](https://user-images.githubusercontent.com/54164614/66747761-a7f17580-eec8-11e9-8ac5-ecdd3a5266dd.png)
-
-### Hot to use it 
-
-It is accessible through "localhost:4000/host". The resulting screen should be this:
-<img width="1209" alt="Skjermbilde 2019-10-25 kl  11 02 25" src="https://user-images.githubusercontent.com/25436721/67535981-580c7d00-f718-11e9-8d3a-e04f186a22fb.png">
-
-Opening this window effectively starts a new quiz session. Students are now able to join the session. When students join, the participants counter starts incrementing. If you close the tab, it stops the session and students are shown the results of the quiz session. After a refresh they will see that they have been logged out.
-
-To post a question to the participants, simply follow the steps in the interface and click "Post". After the time limit you set (plus a little margin to collect answers) you will be redirected to the result screen:
-<img width="1209" alt="Skjermbilde 2019-10-25 kl  11 21 06" src="https://user-images.githubusercontent.com/25436721/67536247-90608b00-f719-11e9-8b77-c10282e73f41.png">
-
-This image shows that you have posted two questions. The newest question will always be shown as the most right bar. Out of the one participants, on the first question no one answered correctly (shown by the lack of a blue bar) and on the second question one person answered correctly (shown be the green bar reaching 1.0).
-
-To post a new question simply click the back button and redo the firs steps.
-
-### Students Page Interface & How To Use 
-
-Accessible to as the root url, i.e. "localhost:4000" or on your phone just "192.168.1.8:4000". This will greet you with the login screen:
-![Screenshot_20191025-113443_Chrome](https://user-images.githubusercontent.com/25436721/67536737-f5b57b80-f71b-11e9-991f-497b6a665165.jpg)
-
-If you try to login before the teacher has started the session, it will not respond. After a the teacher UI has been opened in a browser, the student can login and will be redirected to this page:
-![Screenshot_20191025-113529_Chrome](https://user-images.githubusercontent.com/25436721/67536738-f5b57b80-f71b-11e9-884a-5b00a76574bc.jpg)
-This is the Idle page, and is where the application listens for new questions. The screen encourages students to pay attention to class since there are currently no questions to be answered.
-
-Using the teachers UI to create a new question where I ask about the students colour preference, they are greeted with this screen:
-![Screenshot_20191025-113624_Chrome](https://user-images.githubusercontent.com/25436721/67536739-f64e1200-f71b-11e9-8880-f24e5633597b.jpg)
-
-You can choose an answer by tapping one of the boxes:
-![Screenshot_20191025-113636_Chrome](https://user-images.githubusercontent.com/25436721/67536740-f64e1200-f71b-11e9-9098-89e49a947d25.jpg)
-
-After the timer goes out, you are shown the result of your answer:
-![Screenshot_20191025-113643_Chrome](https://user-images.githubusercontent.com/25436721/67536742-f64e1200-f71b-11e9-9e05-99f3b6f5a69e.jpg)
-After that, you are redirected to the Idle screen and the application stays there until either a new question is posed or the quiz is terminated.
-
-When the quiz finishes, students are shown results from the session. You gain a 100 points per correctly answered question.
-![Screenshot_20191025-113700_Chrome](https://user-images.githubusercontent.com/25436721/67536743-f6e6a880-f71b-11e9-9029-c02faa6adf53.jpg)
-The chart shows the average score of some groups you might participate in. For example it might show that Interaction Design students had an average score of just below 60 in this session.
-If you refresh from here, you will be redirected to the login page. 
  
 Pleaser click the link below for more details.
 
@@ -408,10 +282,6 @@ https://github.com/deco3500-2019/Apple_Pen/issues/11
 
 https://github.com/deco3500-2019/Apple_Pen/issues/16
 
-# Project Summary
-
-Our selected domain became: “Learning in classrooms”. In this project we will look at how mobile and social technologies can facilitate and improve interactions and engagement among students and teachers in a classroom setting.
-
-Based on our own previous experiences we generally agreed that for the most part, the technologies used in the classroom usually consists of chalk blackboard or simple slideware (e.g. powerpoint), which, for us at least, often becomes quite dull. And unless the teacher actively encourages students to engage in interacting with each other, whether it be asking open questions or forming groups to do problem solving, etc. (which can also be socially intimidating for some individuals), there isn’t really too much interactions going on in a classroom. So we decided to dig a little deeper into this, finding out if there is data that supports our suspicions, what effect interactions has on learning and if there exists such solutions - what worked and what didn’t?
+# Summary
 
 During the whole process, the solution we offer is an application called “Quiz Room”. Basically, this application consists of client part & host part. Teacher can edit and send questions through the host part, and then student will receive the questions and can answer it through the client part. The feedback will return to the host part and when the session closed by teacher, the student will receive their finally result.
